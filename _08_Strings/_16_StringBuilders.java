@@ -1,9 +1,11 @@
 package _08_Strings;
 
+import java.util.Scanner;
 // import java.util.ArrayList;
 
 public class _16_StringBuilders {
     public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
         // ArrayList:
         // ArrayList<Character> s = new ArrayList<>();
         // s.add('S');
@@ -32,5 +34,11 @@ public class _16_StringBuilders {
 
         s.delete(3, 7); // 3 to 6
         System.out.println(s);
+
+        // Input
+        StringBuilder s1 = new StringBuilder(sc.nextLine());
+        System.out.println(s1);
+
+        sc.close();
     }
 }
