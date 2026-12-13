@@ -8,7 +8,7 @@ public class _10_Question9 {
 
         int len = arr.length;
         for (int i = 0; i <len; i++) {
-            for (int j = i; j < len; j++) {
+            for (int j = 0; j < i; j++) {
                 int temp = arr[i][j];
                 arr[i][j] = arr[j][i];
                 arr[j][i] = temp;
