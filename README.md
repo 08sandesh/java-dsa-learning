@@ -18,7 +18,7 @@ I regularly update this repository with **concepts, code examples, practice prob
 - `_07_Bubble_Selection_And_Insertion_Sort/` → Bubble sort, Selection sort ✅
 - `_08_Strings/` → String basics, builtin methods, passing string to method, plus operator, string to char array, substrings, new keyword, StringBuilder ✅
 - `_09_2D_Arrays` → Representation, 2D ArrayLists ✅
-- `_10_OOPS` → User defined data type, passing classes to methods ✅
+- `_10_OOPS` → User defined data type, passing classes to methods, method in a class, polymorphism, private, final & static keyword, constructors ✅
 - More folders will be added as I progress
 
 ## 🛠 Tools
