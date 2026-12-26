@@ -10,7 +10,7 @@ public class _05_Question4 {
         int maxInRow = Integer.MAX_VALUE;
 
         for (int i = 0; i < arr.length; i++) {
-            int max = 0;
+            
             for (int j = 0; j < arr[0].length; j++) {
                 if (maxInRow < arr[i][j]) {
                     maxInRow = arr[i][j];
